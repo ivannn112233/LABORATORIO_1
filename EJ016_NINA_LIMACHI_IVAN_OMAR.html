@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head><!--sección de cabecera  -->
+  <title>Registro de Mascotas</title><!--titulo  -->
+</head>
+<body><!-- parte donde va todo el contenido visible de la página web -->
+  <h1>Registro de mascotas</h1><!--titulo tamaño h1  -->
+
+  <form id="pet-form"><!--formulario  -->
+    <label>Nombre: <!--etiqueta que describe el campo  -->
+      <input id="nombre" type="text" required />  <!--cuadro donde el usuario escribe  -->   
+    </label><br><br>
+
+    <label>Edad: <!--etiqueta que describe el campo  -->
+      <input id="edad" type="number" min="0" step="0.1" required /><!--etiqueta que describe el campo  -->
+    </label><br><br>
+
+    <label>Raza: <!--etiqueta que describe el campo  -->
+      <input id="raza" type="text" /><!--cuadro donde el usuario escribe  -->
+    </label><br><br>
+
+    <label>Color: <!--etiqueta que describe el campo  -->
+      <input id="color" type="text" /><!--cuadro donde el usuario escribe  -->
+    </label><br><br>
+
+    <label>Peso: <!--etiqueta que describe el campo  -->
+      <input id="peso" type="number" min="0" step="0.1" /><!--cuadro donde el usuario escribe  -->
+    </label><br><br>
+    <input type="hidden" id="editing-index" value="-1" /><!--cuadro donde el usuario escribe  -->
+
+    <button type="submit">Guardar</button><!--boton guardar  -->
+  </form>
+
+</body>
+</html>

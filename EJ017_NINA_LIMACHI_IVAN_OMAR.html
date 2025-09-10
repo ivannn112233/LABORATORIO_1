@@ -1,0 +1,36 @@
+
+<html>
+
+<head><!--sección de cabecera  -->
+    <title>Registro de Personas</title>
+</head>
+
+<body><!-- parte donde va todo el contenido visible de la página web -->
+    <h1>Registro de Personas</h1><!--titulo tamaño h1  -->
+
+    <form id="person-form"><!--formulario  -->
+        <label>Nombre:<!--etiqueta que describe el campo  -->
+            <input id="nombre" type="text" required><!--etiqueta que describe el campo  -->
+        </label><br><br><!--etiqueta que describe el campo  -->
+
+        <label>Apellidos:<!--etiqueta que describe el campo  -->
+            <input id="apellidos" type="text" required><!--etiqueta que describe el campo  -->
+        </label><br><br><!--etiqueta que describe el campo  -->
+
+        <label>Edad:<!--etiqueta que describe el campo  -->
+            <input id="edad" type="number" min="0" required><!--etiqueta que describe el campo  -->
+        </label><br><br><!--etiqueta que describe el campo  -->
+
+        <label>Género:<!--etiqueta que describe el campo  -->
+            <select id="genero" required>
+                <option value="">Seleccione...</option><!--opciones -->
+                <option value="Masculino">Masculino</option><!--opciones -->
+                <option value="Femenino">Femenino</option><!--opciones -->
+                <option value="Otro">Otro</option><!--opciones -->
+            </select>
+        </label><br><br><!--etiqueta que describe el campo  -->
+
+        <button type="submit">Guardar</button>
+</body>
+
+</html>
